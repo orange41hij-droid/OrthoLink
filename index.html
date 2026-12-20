@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OrthoLink | My Rubber Band Guide</title>
     <link rel="stylesheet" href="style.css">
+    <meta property="og:image" content="https://ortholink.pages.dev/preview.jpeg">
     </head>
 <body>
 <!--Clinic Branding-->
@@ -25,6 +26,15 @@
         <a href="sms:4254225161?body=Hi!%20We%20need%20more%20rubber%20bands." class="action-btn-2">Need More Elastic?</a>
     </div>
 </main>
+ <div id="emergency-modal" class="modal hidden">
+    <div class="modal-card">
+        <h2>Broken Wire or Bracket?</h2>
+            <p><strong>Poking Wire:</strong> Dry it with a tissue and press a small ball of orthodontic wax over the sharp tip.</p>
+            <p><strong>Loose Bracket:</strong> Leave it on the wire, add wax if it rubs, and call during clinic hours to repair.</p>
+            <a href="tel:4254225161" class="action-btn urgent-btn">Severe Pain? Call Office</a>
+            <button type="button" id="close-emergency" class="close-btn">Close</button>
+    </div>
+ </div>
     <footer>
 <p>&copy; 2026 OrthoLink</p>
     </footer>
