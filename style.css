@@ -121,11 +121,11 @@ margin-top: 24px;
   margin-bottom: 8px;
 }
 
-/* Hides the card automatically once opened from the Home Screen */
-@media (display-mode: standalone) {
-  .Save-card {
-    display: none;
-  }
+.sketchfab-embed-wrapper,
+.sketchfab-embed-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
 }
 p {
     color: #475569
