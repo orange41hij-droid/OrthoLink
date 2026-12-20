@@ -114,6 +114,19 @@ h1,h2 {
 color: #666;
 margin-top: 24px;
 }
+.Save-card p{
+    margin-bottom: 8px;
+}
+.Save-card p {
+  margin-bottom: 8px;
+}
+
+/* Hides the card automatically once opened from the Home Screen */
+@media (display-mode: standalone) {
+  .Save-card {
+    display: none;
+  }
+}
 p {
     color: #475569
 }
