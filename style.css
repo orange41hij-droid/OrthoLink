@@ -26,8 +26,12 @@ background-color: #f8fafc;
 padding: 16px;
 border-radius: 12px;
 border: 1px solid #cbd5e1;
+margin-top: 1px;
 margin-bottom: 20px;
-  margin-top: 1px;
+}
+.Save-card {
+    font-size: 13px;
+
 }
 .back-link {
         color: #0f172a;
@@ -85,6 +89,7 @@ text-decoration: none;
     background-color: #a10808;
 }
 .action-btn-2 {
+    color: #0d9488;
 background-color: #e2e8f0;
 display: block;
 width: 100%;
@@ -95,11 +100,19 @@ border: none;
 text-decoration: none;
     cursor: pointer;
 }
+.action-btn-2:hover {
+     background-color: #e0f2fe;
+}
 .action-btn:hover {
     background-color: #0369a1;
 }
 h1,h2 {
     color: #0f172a
+}
+.Medical-Disclaimer {
+    font-size: 12px;
+color: #666;
+margin-top: 24px;
 }
 p {
     color: #475569
