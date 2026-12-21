@@ -3,7 +3,6 @@
     box-sizing: border-box;
 }
  body {
-        background-attachment: fixed;
 background-image: url(demo-background.jpg);
 background-size: cover;
 background-position: center;
@@ -142,20 +141,38 @@ text-decoration: none;
     background-color: #0369a1;
 }
 h1,h2 {
-    color: #0f172a
+    color: #94b8ff
+}
+.Save-card {
+    background-color: #6281a8;
+    color: #ffffff;
+display: block;
+width: 100%;
+padding: 12px;
+border-radius: 12px;
+margin-bottom: 12px;
+border: none;
+text-decoration: none;
+    cursor: pointer;
 }
 .Medical-Disclaimer {
+    color: #48515c;
+    background-color: #e2e8f0;
+display: block;
+width: 100%;
+padding: 12px;
+border-radius: 12px;
+margin-bottom: 12px;
+border: none;
+text-decoration: none;
+    cursor: pointer;
     font-size: 11px;
-color: #666;
 margin-top: 24px;
 }
 .Save-card p{
     margin-bottom: 8px;
+    color: #abe0ff;
 }
-.Save-card p {
-  margin-bottom: 8px;
-}
-
 .sketchfab-embed-wrapper,
 .sketchfab-embed-wrapper iframe {
   width: 100%;
@@ -163,7 +180,20 @@ margin-top: 24px;
   border: none;
 }
 p {
-    color: #475569
+    color: #90b2e0
+}
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100lvh;
+    z-index: -1;
+    pointer-events: none;
+    background-image: url(demo-background.jpg);
+    background-size: cover;
+    background-position: center;
 }
 @media (max-width: 600px) {
     body {
