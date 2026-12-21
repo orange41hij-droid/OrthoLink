@@ -4,7 +4,9 @@
 }
  body {
         background-attachment: fixed;
-
+background-image: url(demo-background.jpg);
+background-size: cover;
+background-position: center;
         text-align: center;
 font-family: system-ui, sans-serif;
 max-width: 480px;
@@ -81,8 +83,16 @@ max-width: 185px;
     margin-bottom: 10px;
 }
 .Contact-info a{
+    margin-bottom: 17px;
+    background-color: #e2e8f0;
+    color: #0056b3;
+    border-radius: 16px;
+    padding: 20px;
     display: block;
     text-decoration: none;
+}
+.Contact-info a:hover {
+    background-color: #39aca2;
 }
 .action-btn{
     color: #1e293b;
@@ -98,7 +108,7 @@ text-decoration: none;
     cursor: pointer;
 }
 .action-btn-urgent-btn {
-    color: #b46b18;;
+    color: #b46b18;
 background-color: #e2e8f0;
 display: block;
 width: 100%;
