@@ -83,11 +83,12 @@ max-width: 185px;
     margin-bottom: 10px;
 }
 .Contact-info a{
+    font-size: 18px;
     margin-bottom: 17px;
     background-color: #e2e8f0;
     color: #0056b3;
     border-radius: 16px;
-    padding: 20px;
+    padding: 15px;
     display: block;
     text-decoration: none;
 }
@@ -163,4 +164,9 @@ margin-top: 24px;
 }
 p {
     color: #475569
+}
+@media (max-width: 600px) {
+    body {
+        background-image: url(mobile-background.jpg);
+    }
 }
