@@ -50,7 +50,7 @@ display: block;
 width: 100%;
 padding: 12px;
 border-radius: 12px;
-margin-bottom: 12px;
+margin-bottom: 24px;
 border: none;
 text-decoration: none;
     cursor: pointer;}
@@ -142,7 +142,7 @@ display: block;
 width: 100%;
 padding: 12px;
 border-radius: 12px;
-margin-bottom: 12px;
+margin-bottom: 30px;
 border: none;
 border: 1px solid #729c97;
 text-decoration: none;
@@ -181,10 +181,10 @@ border: none;
 text-decoration: none;
     cursor: pointer;
     font-size: 11px;
-margin-top: 24px;
+margin-top: 30px;
 }
 .Save-card p{
-    margin-bottom: 8px;
+    margin-bottom: 10px;
     color: #abe0ff;
 }
 .sketchfab-embed-wrapper,
